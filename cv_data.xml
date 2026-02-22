@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-02-22 10:44:03 by Eclipse SUMO netedit Version 1.24.0
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumocfg-file value="C:\Users\ASUS\Desktop\research\connected Vehicle\cv.sumocfg"/>
+        <route-files value="C:\Users\ASUS\Desktop\research\connected Vehicle\cv.rou.xml"/>
+        <sumo-net-file value="C:\Users\ASUS\Desktop\research\connected Vehicle\cv.net.xml"/>
+    </input>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="0"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.50"/>
+        <rectangular-lane-cut value="0"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="0"/>
+    </pedestrian>
+
+</neteditConfiguration>
+-->
+
+<Parameter xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/parameter_file.xsd">
+    <param key="device.fcd.probability " value="1"/>
+    <param key="device.btsender.probability " value="1"/>
+    <param key="device.btreceiver.probability " value="1"/>
+    <param key="device.rerouting.probability " value="1"/>
+    <param key="has.rerouting.device " value="1"/>
+</Parameter>
